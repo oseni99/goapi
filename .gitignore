@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+*.out
+go.work
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Environment
+.env
